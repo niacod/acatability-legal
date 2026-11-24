@@ -18,8 +18,9 @@ If you have a question, or want to use any of the rights below, email
 
 ## The short version
 
-- We collect only what the app needs to work. There is no advertising, no
-  tracking, and no analytics or crash-reporting service in the app.
+- No ads and no tracking. We count anonymous app use (like "a check-in was
+  saved") with TelemetryDeck. It never gets what you write, your name, your
+  email or your account. You can turn it off in Me.
 - Your journal text is private. Nobody in your pact ever sees it.
 - The others in your pact see only your name, your cat, which days you
   checked in, and whatever you choose to share on each entry.
@@ -57,8 +58,8 @@ example, how many people checked in this week) to see if the app is
 helping. Those totals never name anyone and stay with us. None of it is
 used for tracking or advertising, sold, or shared with data brokers.
 
-Your data is linked to your account, because a journal that isn't linked
-to you would be of no use to you.
+Your data is linked to your account, except anonymous usage counts, because
+a journal that isn't linked to you would be of no use to you.
 
 ## What stays on your phone or iPad
 
@@ -77,6 +78,27 @@ cat, your cat's name and whether you've checked in today. The app hands
 it these from your phone's own storage; nothing is sent anywhere for it.
 Anyone who can see your home screen can see the widget, so remove it if
 you'd rather keep your cat's name to yourself.
+
+## Anonymous usage counts
+
+We use **TelemetryDeck** to count, in general, how the app gets used. What
+it sends: that the app was opened, that a check-in was saved, which tab you
+tapped, that you made or shared an invite, joined a pact, sent a nudge or a
+paw, answered the notification question, opened the paywall, started a
+trial or bought a plan, or sent feedback. Along with each of those, it
+sends your app version, your iOS version, your device model and a rough
+region, plus a random ID that's scrambled (hashed) on your phone so it
+can't be turned back into anything that identifies you.
+
+It never gets your journal text, your name, your email, your account,
+anything you typed, or which screen you were on beyond the tap itself. This
+isn't linked to your account and isn't used to track you across apps or
+websites.
+
+You can switch it off at any time: **Me → Share anonymous usage**. Turning
+it off stops it at once. TelemetryDeck keeps this data with no fixed
+deletion schedule; they expect to delete it after 7 to 10 years, but don't
+guarantee that yet.
 
 ## Where it's stored
 
@@ -101,8 +123,9 @@ checked in and the name of that friend's cat. When you check in, the same
 goes for your name and your cat's name. Daily reminders never leave your
 phone.
 
-Supabase, Apple and (if you sign in with Google) Google process data for us. We don't share your data with
-anyone else, unless the law requires us to.
+Supabase, Apple, (if you sign in with Google) Google, and **TelemetryDeck
+GmbH** (Germany) for anonymous usage counts, process data for us. We don't
+share your data with anyone else, unless the law requires us to.
 
 ## Who can see what
 
@@ -233,6 +256,9 @@ permanently deletes:
 - the Apple sign-in token, after we ask Apple to cancel the link to your
   Apple ID.
 
+Anonymous usage counts aren't linked to your account, so there's nothing of
+yours to delete there.
+
 If you left a pact or were removed from one in the 30 days before, the
 record that the others were told (with your name as it was) stays until
 those 30 days are up.
@@ -251,7 +277,9 @@ how we use it, and to take it elsewhere. Email **info@qurek.biz** and we
 will answer within one month.
 
 We rely on **performing our contract with you** (providing the app you
-signed up for) as the legal basis for using your data.
+signed up for) as the legal basis for using your data, and **legitimate
+interests** (knowing which parts of the app help people) for anonymous
+usage counts.
 
 If you're unhappy with how we've handled your data, you can complain to
 the Information Commissioner's Office (ico.org.uk).
